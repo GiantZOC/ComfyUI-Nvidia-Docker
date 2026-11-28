@@ -112,7 +112,7 @@ services:
       # ComfyUI falls back to "estimate based model loading" on its own — which is
       # exactly the old --normalvram behavior — so dropping the flag is a no-op,
       # not a behavior change. See comfy/cli_args.py's vram_group / is_dynamic_vram_enabled().
-      COMFY_CMDLINE_EXTRA: "--disable-dynamic-vram --reserve-vram 1 --disable-pinned-memory --disable-mmap --use-sage-attention --bf16-unet --bf16-vae --bf16-text-enc --dont-upcast-attention --force-fp16"
+      COMFY_CMDLINE_EXTRA: "--disable-dynamic-vram --reserve-vram 1 --disable-pinned-memory --disable-mmap --use-sage-attention --bf16-unet --bf16-text-enc --dont-upcast-attention --force-fp16"
 
       # Expose all GPUs; 'video' capability is needed for libnvcuvid.so
       NVIDIA_VISIBLE_DEVICES: all
